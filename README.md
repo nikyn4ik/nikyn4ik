@@ -38,7 +38,7 @@ I value clean code, understandable architecture and practical solutions.
 - Visual Studio 2022  
 - Android Studio, Xcode  
 - Git, GitHub
-- 
+  
 ---
 
 ## Experience summary
