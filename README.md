@@ -2,7 +2,7 @@
 
 ## About me
 
-I am a .NET developer with commercial experience in building backend logic and applications using C#.  
+I'm a .NET developer with commercial experience in building backend logic and applications using C#.  
 I mainly work with ASP.NET Core, desktop and cross-platform applications, and relational databases.  
 I value clean code, understandable architecture and practical solutions.
 
@@ -45,4 +45,4 @@ I value clean code, understandable architecture and practical solutions.
 
 I have commercial experience developing and supporting internal systems and applications, including REST APIs and web applications built with ASP.NET Core.  
 I worked with Entity Framework Core, designed and optimized SQL queries, and participated in maintaining and improving existing solutions.  
-I am interested in backend development, application performance, and further growth within the .NET ecosystem.
+I'm interested in backend development, application performance, and further growth within the .NET ecosystem.
