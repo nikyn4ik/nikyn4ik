@@ -14,7 +14,7 @@ I value clean code, understandable architecture and practical solutions.
   <img src="https://img.shields.io/badge/Gmail-%23D14836.svg?&style=for-the-badge&logo=gmail&logoColor=white" />
 </a>
 &nbsp;&nbsp;
-<a href="https://telegram.me/nikyn4ik">
+<a href="https://telegram.me/th3sputn1k">
   <img src="https://img.shields.io/badge/Telegram-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white" />
 </a>
 
